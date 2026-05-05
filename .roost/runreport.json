@@ -1,0 +1,478 @@
+{
+  "run_id": "e25ec71e",
+  "started_at": "2026-05-05T10:01:44.883053Z",
+  "ended_at": "2026-05-05T10:06:35.856755Z",
+  "status": "partial",
+  "config": {
+    "repo": "/private/var/tmp/Roost/RoostGPT/bankcurrency-converter/1777975205/source/currencyconverter",
+    "out": "/private/var/tmp/Roost/RoostGPT/bankcurrency-converter/1777975205/source/currencyconverter",
+    "workers": 5,
+    "scenarios_from": "planner",
+    "provider": "env:AI_TYPE",
+    "model": "azure/gpt-4.1",
+    "jedi": true
+  },
+  "summary": {
+    "targets_total": 12,
+    "targets_passed": 1,
+    "targets_failed": 11,
+    "targets_partial": 0,
+    "targets_skipped": 0,
+    "scenarios_total": 4,
+    "scenarios_passed": 4,
+    "scenarios_failed": 0,
+    "coverage_weighted": null,
+    "llm_cost_usd": 0.1697,
+    "llm_input_tokens": 216037,
+    "llm_output_tokens": 1785,
+    "llm_cache_read_input_tokens": 184448,
+    "llm_cache_creation_input_tokens": 0,
+    "llm_api_calls": 7,
+    "elapsed_ms": 0
+  },
+  "targets": [
+    {
+      "target_symbol_id": "currency_converter.__main__.grouper",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/__main__.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.__main__.grouper"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.__main__.main",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/__main__.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.__main__.main"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.CurrencyConverter.convert",
+      "symbol_kind": "method",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.CurrencyConverter.convert"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.CurrencyConverter.load_file",
+      "symbol_kind": "method",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.CurrencyConverter.load_file"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.CurrencyConverter.load_lines",
+      "symbol_kind": "method",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.CurrencyConverter.load_lines"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.S3CurrencyConverter.load_file",
+      "symbol_kind": "method",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.S3CurrencyConverter.load_file"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.get_lines_from_zip",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.get_lines_from_zip"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.list_dates_between",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.list_dates_between"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.memoize",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.memoize"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.memoize.wrapper",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": [
+        36,
+        39
+      ],
+      "test_file": "/private/var/tmp/Roost/RoostGPT/bankcurrency-converter/1777975205/source/currencyconverter/currency_converter/test_memoize_wrapper.py",
+      "test_file_hash": "sha256:a24085a2eb5b94f2955ac94e603b83564fac7096f4cc12271cfcd3f97df9a29b",
+      "test_status": "passed",
+      "iterations": 7,
+      "pivots": 0,
+      "scenarios": [
+        {
+          "scenario_id": "currency_converter.currency_converter.memoize.wrapper#0",
+          "scenario_name": "basic_memoization",
+          "passed": true,
+          "duration_ms": null,
+          "failure_reason": null,
+          "stderr_excerpt": null
+        },
+        {
+          "scenario_id": "currency_converter.currency_converter.memoize.wrapper#1",
+          "scenario_name": "different_args_cache",
+          "passed": true,
+          "duration_ms": null,
+          "failure_reason": null,
+          "stderr_excerpt": null
+        },
+        {
+          "scenario_id": "currency_converter.currency_converter.memoize.wrapper#2",
+          "scenario_name": "non_hashable_args_error",
+          "passed": true,
+          "duration_ms": null,
+          "failure_reason": null,
+          "stderr_excerpt": null
+        },
+        {
+          "scenario_id": "currency_converter.currency_converter.memoize.wrapper#3",
+          "scenario_name": "function_exception_not_cached",
+          "passed": true,
+          "duration_ms": null,
+          "failure_reason": null,
+          "stderr_excerpt": null
+        }
+      ],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.16968199999999997,
+      "writer_input_tokens": 216037,
+      "writer_output_tokens": 1785,
+      "writer_cache_read_input_tokens": 184448,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": []
+    },
+    {
+      "target_symbol_id": "currency_converter.currency_converter.parse_date",
+      "symbol_kind": "function",
+      "source_file": "currency_converter/currency_converter.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "currency_converter.currency_converter.parse_date"
+        }
+      ]
+    },
+    {
+      "target_symbol_id": "test_main.last_n_days",
+      "symbol_kind": "function",
+      "source_file": "test_main.py",
+      "source_range": null,
+      "test_file": "",
+      "test_file_hash": "",
+      "test_status": "failed",
+      "iterations": 0,
+      "pivots": 0,
+      "scenarios": [],
+      "coverage_pct": null,
+      "writer_cost_usd": 0.0,
+      "writer_input_tokens": 0,
+      "writer_output_tokens": 0,
+      "writer_cache_read_input_tokens": 0,
+      "writer_cache_creation_input_tokens": 0,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "TASK_CRASHED",
+          "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests",
+          "symbol": "test_main.last_n_days"
+        }
+      ]
+    }
+  ],
+  "files_written": [
+    {
+      "path": "currency_converter/test_memoize_wrapper.py",
+      "hash": "sha256:a24085a2eb5b94f2955ac94e603b83564fac7096f4cc12271cfcd3f97df9a29b",
+      "status": "created"
+    }
+  ],
+  "pr_ready": {
+    "branch_suggestion": "roost/python-tests-20260505-1006",
+    "commit_message": "roost-pytest: add 1 test file(s)",
+    "pr_title": "Auto-generated Python unit tests (1 file(s))",
+    "pr_body_markdown": "## Summary\n- 1 targets with fully green tests\n\n## Generated test files\n- `currency_converter/test_memoize_wrapper.py`",
+    "changed_files": [
+      "currency_converter/test_memoize_wrapper.py"
+    ]
+  },
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.__main__.grouper"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.__main__.main"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.CurrencyConverter.convert"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.CurrencyConverter.load_file"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.CurrencyConverter.load_lines"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.S3CurrencyConverter.load_file"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.get_lines_from_zip"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.list_dates_between"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.memoize"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "currency_converter.currency_converter.parse_date"
+    },
+    {
+      "severity": "error",
+      "code": "TASK_CRASHED",
+      "message": "RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\nzure/azure.py\", line 343, in completion\n  File \"litellm/llms/azure/azure.py\", line 155, in make_sync_azure_openai_chat_completion_request\n  File \"litellm/llms/azure/azure.py\", line 147, in make_sync_azure_openai_chat_completion_request\n  File \"openai/_legacy_response.py\", line 367, in wrapped\n  File \"openai/_utils/_utils.py\", line 286, in wrapper\n  File \"openai/resources/chat/completions/completions.py\", line 1204, in create\n  File \"openai/_base_client.py\", line 1297, in post\n  File \"openai/_base_client.py\", line 1070, in request\nopenai.RateLimitError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"litellm/main.py\", line 1752, in completion\n  File \"litellm/llms/azure/azure.py\", line 378, in completion\nlitellm.llms.azure.common_utils.AzureOpenAIError: Error code: 429 - {'error': {'message': 'Too Many Requests', 'type': 'too_many_requests', 'param': None, 'code': 'too_many_requests'}}\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"roost_pytest/orchestrator.py\", line 535, in guarded\n  File \"roost_pytest/orchestrator.py\", line 222, in _one_target\n  File \"asyncio/threads.py\", line 25, in to_thread\n  File \"concurrent/futures/thread.py\", line 59, in run\n  File \"roost_pytest/planner/agent.py\", line 186, in run_planner\n  File \"roost_pytest/llm/client.py\", line 190, in complete\n  File \"litellm/utils.py\", line 1772, in wrapper\n  File \"litellm/utils.py\", line 1593, in wrapper\n  File \"litellm/main.py\", line 4420, in completion\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2456, in exception_type\n  File \"litellm/litellm_core_utils/exception_mapping_utils.py\", line 2258, in exception_type\nlitellm.exceptions.RateLimitError: litellm.RateLimitError: AzureException RateLimitError - Too Many Requests\n",
+      "symbol": "test_main.last_n_days"
+    },
+    {
+      "severity": "info",
+      "code": "EXISTING_TEST_ALONGSIDE",
+      "message": "hand-written test exists at currency_converter/__main__.py; the new roost test is generated alongside (the deterministic path is bumped with a `_roost` suffix if it would conflict) and carries an annotation banner pointing at the existing file so a reviewer can see both",
+      "symbol": "currency_converter.__main__.grouper"
+    },
+    {
+      "severity": "info",
+      "code": "EXISTING_TEST_ALONGSIDE",
+      "message": "hand-written test exists at currency_converter/currency_converter.py; the new roost test is generated alongside (the deterministic path is bumped with a `_roost` suffix if it would conflict) and carries an annotation banner pointing at the existing file so a reviewer can see both",
+      "symbol": "currency_converter.currency_converter.CurrencyConverter.convert"
+    },
+    {
+      "severity": "info",
+      "code": "EXISTING_TEST_ALONGSIDE",
+      "message": "hand-written test exists at test_main.py; the new roost test is generated alongside (the deterministic path is bumped with a `_roost` suffix if it would conflict) and carries an annotation banner pointing at the existing file so a reviewer can see both",
+      "symbol": "test_main.last_n_days"
+    }
+  ]
+}
